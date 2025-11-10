@@ -9,11 +9,14 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div>
             <div className="flex items-center space-x-3 mb-4">
-              <img src="/lovable-uploads/eb146da5-e84b-4dd7-b5ae-9acbd73d3f38.png" alt="Tropikal Bali Group" className="h-12 w-auto" />
+              <div className="text-2xl font-bold">
+                <span className="bg-gradient-to-r from-accent to-white bg-clip-text text-transparent">MPAMBIJE</span>
+                <span className="block text-base font-normal text-white/90">GROUP</span>
+              </div>
             </div>
             <p className="text-white/70 mb-4">
-              Your trusted partner for luxury tropical properties in Bali. 
-              Discover paradise with our expert guidance.
+              Your trusted partner for luxury properties in Tanzania. 
+              Discover exceptional real estate opportunities with our expert guidance.
             </p>
           </div>
           
@@ -61,7 +64,7 @@ const Footer = () => {
         </div>
         
         <div className="border-t border-white/20 mt-8 pt-8 text-center text-white/70">
-          <p>&copy; 2024 Tropikal Bali Group. All rights reserved.</p>
+          <p>&copy; 2024 MPAMBIJE GROUP. All rights reserved.</p>
         </div>
       </div>
     </footer>

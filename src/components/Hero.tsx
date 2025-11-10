@@ -16,11 +16,11 @@ const Hero = memo(() => {
           <span className="block bg-gradient-to-r from-yellow-300 to-orange-300 bg-clip-text text-transparent">
             Paradise
           </span>
-          in Bali
+          in Tanzania
         </h1>
         
         <p className="text-xl md:text-2xl text-white/90 mb-8 max-w-2xl mx-auto">
-          The best Bali properties, from bamboo getaways to family villas with comfortable design, reliable service, and an easy location near the best spots on the island.
+          Premium Tanzanian properties, from serene retreats to luxury family villas with exceptional design, trusted service, and prime locations near the country's most spectacular destinations.
         </p>
         
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">

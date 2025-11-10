@@ -9,13 +9,13 @@ const About = () => {
           <div className="text-center">
             <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
               About 
-              <span className="block text-primary">Tropikal Bali Group</span>
+              <span className="block text-primary">MPAMBIJE GROUP</span>
             </h2>
             <p className="text-lg text-muted-foreground mb-6 max-w-4xl mx-auto">
-              Tropikal Bali Group is a real estate brokerage and development company based in Bali, founded in 2021 with a mission to create sustainable, nature-connected properties that reflect the spirit of the island. We specialize in villa development, land sourcing and sales, property investment, and full-service villa management.
+              MPAMBIJE GROUP is a premier real estate development and investment company based in Tanzania, committed to delivering exceptional properties that capture the essence of East African elegance. We specialize in luxury villa development, prime land sourcing, strategic property investment, and comprehensive property management services.
             </p>
             <p className="text-lg text-muted-foreground mb-8 max-w-4xl mx-auto">
-              Every project we take on is designed to blend with its surroundings, using eco-friendly materials like bamboo and reclaimed wood to build with the land, not over it. Our goal is to deliver lasting value by combining smart investment strategies with thoughtful, environmentally conscious design.
+              Our approach combines modern design with respect for Tanzania's rich natural heritage. We create properties that offer both exceptional living experiences and strong investment returns, serving local and international clients seeking premium real estate opportunities in one of Africa's most dynamic markets.
             </p>
             <div className="flex justify-center">
               <Button variant="hero" size="lg">

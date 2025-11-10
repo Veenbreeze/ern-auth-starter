@@ -103,7 +103,10 @@ const Header = () => {
       <div className="container mx-auto px-4 sm:px-6 py-3 sm:py-4">
         <div className="flex items-center justify-between">
           <div className="flex items-center space-x-3 flex-shrink-0">
-            <img src="/lovable-uploads/6346235b-2e41-4fe7-a89f-0bf2e6e41f05.png" alt="Tropikal Bali Group" className="h-12 sm:h-16 w-auto" />
+            <div className="text-2xl sm:text-3xl font-bold">
+              <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">MPAMBIJE</span>
+              <span className="block text-sm sm:text-base font-normal text-secondary">GROUP</span>
+            </div>
           </div>
           
           <nav className="hidden md:flex items-center justify-center flex-1 space-x-4 lg:space-x-6 xl:space-x-8">

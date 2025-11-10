@@ -13,10 +13,10 @@ const Contact = () => {
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
-            Ready to Find Your Paradise?
+            Ready to Discover Your Opportunity?
           </h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            Get in touch with our team to discover your perfect tropical property in Bali.
+            Get in touch with MPAMBIJE GROUP to explore premium properties in Tanzania.
           </p>
         </div>
         
@@ -118,13 +118,13 @@ const Contact = () => {
                 </div>
               </a>
               <h4 className="font-semibold text-foreground mb-2">LinkedIn</h4>
-              <a 
+               <a 
                 href="https://www.linkedin.com/company/tropikalbaligroup" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="text-primary hover:text-primary-glow transition-smooth"
               >
-                Tropikal Bali Group
+                MPAMBIJE GROUP
               </a>
             </div>
           </div>
