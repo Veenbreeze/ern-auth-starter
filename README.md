@@ -1,73 +1,36 @@
-# Welcome to your Lovable project
+# 🏝️ Mpambije Balli — Welcome in Tanzania 🇹🇿
 
-## Project info
+**Developer:** Victor Mpambije  
+**Language & Stack:** TypeScript | HTML | CSS | JavaScript | Node.js (optional)  
 
-**URL**: https://lovable.dev/projects/9f47e750-591a-47bd-97c5-f31c47bf8033
+---
 
-## How can I edit this code?
+## 🌍 Project Overview
 
-There are several ways of editing your application.
+**Mpambije Balli — Welcome in Tanzania** is a modern web platform built with **TypeScript** to help users easily discover and explore beautiful, relaxing destinations across different regions of **Tanzania**.  
 
-**Use Lovable**
+The goal of this project is to create a simple, elegant, and responsive experience for both locals and travelers looking for the perfect place to rest, unwind, or enjoy Tanzania’s natural beauty.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/9f47e750-591a-47bd-97c5-f31c47bf8033) and start prompting.
+---
 
-Changes made via Lovable will be committed automatically to this repo.
+## ✨ Key Features
+- 🗺️ **Explore by Region** – Browse destinations by area or city  
+- 🏖️ **Relaxation Spots** – Find peaceful beaches, resorts, and lodges  
+- 🧭 **Interactive Interface** – Clean and responsive UI built with TypeScript  
+- 💬 **Local Insight** – Highlights authentic Tanzanian experiences  
+- 📱 **Fully Responsive** – Works seamlessly across all devices  
 
-**Use your preferred IDE**
+---
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## 🧰 Technologies Used
+- **Frontend:** TypeScript, HTML5, CSS3  
+- **Styling:** Custom CSS with animations and transitions  
+- **Version Control:** Git & GitHub  
+- **Editor:** Visual Studio Code  
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+---
 
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/9f47e750-591a-47bd-97c5-f31c47bf8033) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+## 🚀 How to Run
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/Veenbreeze/ern-auth-starter.git
