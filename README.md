@@ -34,3 +34,10 @@ The goal of this project is to create a simple, elegant, and responsive experien
 1. Clone this repository:
    ```bash
    git clone https://github.com/Veenbreeze/ern-auth-starter.git
+
+
+   installation
+   npm install
+
+   runserver
+   npm run dev
