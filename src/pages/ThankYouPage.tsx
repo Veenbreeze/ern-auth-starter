@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 import { useEffect } from "react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -18,7 +19,11 @@ const ThankYouPage = () => {
     try {
       const data = JSON.parse(enquiryData);
       if (data?.message) message = data.message;
-    } catch {}
+    } catch (err) {
+      // Log the error for debugging but do not break the UI
+      // eslint-disable-next-line no-console
+      console.error("Failed to parse enquiryData from sessionStorage:", err);
+    }
   }
 
   return (

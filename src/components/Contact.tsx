@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
@@ -41,19 +42,19 @@ const Contact = () => {
               </a>
               <h4 className="font-semibold text-foreground mb-2">WhatsApp Booking</h4>
               <a 
-                href="https://wa.me/6282114511214" 
+                href="https://wa.me/0616524726" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="text-primary hover:text-primary-glow transition-smooth"
-                onClick={() => (window as any).gtag_report_conversion("https://wa.me/6282114511214")}
+                onClick={() => (window as any).gtag_report_conversion("https://wa.me/06165247264")}
               >
-                +62 821-1451-1214
+                0616524726
               </a>
             </div>
             
             <div className="text-center">
               <a 
-                href="mailto:Tropikalbaligroup@gmail.com"
+                href="mailto:mpambijevictor04p@gmail.com"
                 className="block"
               >
                 <div className="flex justify-center mb-4">
@@ -67,10 +68,10 @@ const Contact = () => {
               </a>
               <h4 className="font-semibold text-foreground mb-2">Email</h4>
               <a 
-                href="mailto:Tropikalbaligroup@gmail.com" 
+                href="mailto:mpambijevictor04p@gmail.com" 
                 className="text-primary hover:text-primary-glow transition-smooth"
               >
-                Tropikalbaligroup@gmail.com
+                mpambijevictor04p@gmail.com
               </a>
             </div>
             
@@ -92,12 +93,12 @@ const Contact = () => {
               </a>
               <h4 className="font-semibold text-foreground mb-2">Follow Us</h4>
               <a 
-                href="https://instagram.com/balibamboovillas" 
+                href="https://instagram.com/veenbreeze_17" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="text-primary hover:text-primary-glow transition-smooth"
               >
-                @balibamboovillas
+                @veenbreeze_17
               </a>
             </div>
             
@@ -119,7 +120,7 @@ const Contact = () => {
               </a>
               <h4 className="font-semibold text-foreground mb-2">LinkedIn</h4>
                <a 
-                href="https://www.linkedin.com/company/tropikalbaligroup" 
+                href="https://www.linkedin.com/veenbreeze_17" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="text-primary hover:text-primary-glow transition-smooth"
